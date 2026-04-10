@@ -68,3 +68,147 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+ ####
+
+ # ⚽ FIFA Player Cards (React App)
+
+## 📌 Overview
+
+This project is a simple React application that displays FIFA-style player cards using **React Bootstrap**. Each card shows player details such as name, team, nationality, jersey number, age, and image.
+
+---
+
+## 🚀 Features
+
+* Display multiple football players as cards
+* Uses **React Bootstrap** for UI
+* Dynamic rendering using `.map()`
+* Props destructuring
+* Default props for fallback values
+* Clean and responsive layout
+
+---
+
+## 🛠️ Tech Stack
+
+* React (Create React App)
+* React Bootstrap
+* JavaScript (ES6)
+* CSS (inline styling)
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+│
+├── assets/              # Local images (optional)
+├── components/
+│   ├── Player.js
+│   └── PlayersList.js
+│
+├── players.js           # Player data
+├── App.js
+└── index.js
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/fifa-player-cards.git
+cd fifa-player-cards
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Install React Bootstrap:
+
+```bash
+npm install react-bootstrap bootstrap
+```
+
+4. Start the app:
+
+```bash
+npm start
+```
+
+---
+
+## 📊 Player Data Example
+
+```js
+{
+  name: "Lionel Messi",
+  team: "Inter Miami",
+  nationality: "Argentina",
+  jerseyNumber: 10,
+  age: 37,
+  image: "image-url"
+}
+```
+
+---
+
+## 🧩 Components
+
+### Player.js
+
+* Displays a single player using a Bootstrap Card
+* Uses props destructuring
+* Includes default props
+
+### PlayersList.js
+
+* Imports player data
+* Maps through players array
+* Renders multiple Player components
+
+---
+
+## 🎨 Styling
+
+* Inline styles used for layout and spacing
+* Bootstrap handles most of the UI design
+
+---
+
+## ⚠️ Notes
+
+* If images don’t load, use:
+
+  * Local images (recommended)
+  * Reliable URLs (e.g., Wikipedia)
+* Ensure correct import paths for local assets
+
+---
+
+## 🔥 Future Improvements
+
+* Add player ratings ⭐
+* Add search/filter functionality 🔍
+* Add animations (hover effects, transitions)
+* Convert cards to FIFA Ultimate Team style 🎮
+
+---
+
+## 👨‍💻 Author
+
+Alex Kiprop
+
+---
+
+## 📜 License
+
+This project is open-source and free to use.
